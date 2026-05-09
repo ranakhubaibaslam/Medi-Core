@@ -248,6 +248,7 @@ public:
     }
 
     // Getters aur setData zaroori hain FileHandler ke liye
+    // getter and setData is necessary for the FileHandler to read/write appointments from/to file
     int getId() const {
         return appointmentID;
     }
